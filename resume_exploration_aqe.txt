@@ -1,0 +1,4 @@
+config;aqe;shuffle_partitions;duree_s;nb_lignes
+A_AQE_off_200part;False;200;10.1058;1262
+B_AQE_off_8part;False;8;2.0495;1262
+C_AQE_on_200part;True;200;2.5504;1262
